@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.10] - 2026-12-07
+
+Go toolchain only.
+
 ### Changed
 
 - Go toolchain 1.26.10 → 1.26.11 in `go.mod`, CI (`ci.yml`, `smoke.yml`, `release.yml` `go-version`), the musl build image default (`scripts/build-musl.sh`), the packaging test assertion (`internal/config/packaging_artifacts_test.go`), and current-pin docs (`docs/dev.md`, `docs/install.md`, `docs/release.md`); go1.26.11 includes security fixes to cgo, the go command, the compiler, the linker and net/http.
@@ -301,7 +305,8 @@ feature-complete orchestrator with multi-arch packaging.
 - Engines not bundled: install **ratarmount-rs**, fuse3/macFUSE, optional
   archiveconverter and 7z separately.
 
-[Unreleased]: https://github.com/hilather/mount-wrapper/compare/v0.1.9...HEAD
+[Unreleased]: https://github.com/hilather/mount-wrapper/compare/v0.1.10...HEAD
+[0.1.10]: https://github.com/hilather/mount-wrapper/releases/tag/v0.1.10
 [0.1.9]: https://github.com/hilather/mount-wrapper/releases/tag/v0.1.9
 [0.1.8]: https://github.com/hilather/mount-wrapper/releases/tag/v0.1.8
 [0.1.7]: https://github.com/hilather/mount-wrapper/releases/tag/v0.1.7
